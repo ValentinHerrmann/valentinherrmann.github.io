@@ -1,5 +1,6 @@
 ---
 title: "SQL Testing libraries"
+order: 3
 excerpt: "Python libraries for automatically checking students' SQL queries, e.g. in Artemis"
 header:
   image: sql_testing/banner.png

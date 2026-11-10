@@ -1,5 +1,6 @@
 ---
 title: "SQLution"
+order: 2
 excerpt: "A simple SQLite online software aiming to provide a framework for database projects in K-12."
 header:
   image: sqlution/banner.png

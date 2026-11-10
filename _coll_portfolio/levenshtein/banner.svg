@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4000" height="1000" viewBox="0 0 4000 1000">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1e3a8a"/></linearGradient></defs>
+<rect width="4000" height="1000" fill="url(#g)"/>
+<g text-anchor="middle">
+<text x="2000" y="230" font-size="140" fill="#e2e8f0" font-family="DejaVu Sans, sans-serif" font-weight="bold">Levenshtein Testing Framework</text>
+<g font-family="DejaVu Sans Mono, monospace" font-size="84" font-weight="bold">
+<text x="2000" y="440" fill="#fbbf24">⚠ DEVIATION in Car ⚠</text>
+<text x="2000" y="590" fill="#94a3b8">Expect: private double <tspan fill="#4ade80">price</tspan></text>
+<text x="2000" y="740" fill="#94a3b8">Actual: private double <tspan fill="#f87171">prize</tspan></text>
+<text x="2000" y="900" fill="#4ade80">structure: −1 point · behaviour: still tested ✓</text>
+</g></g></svg>

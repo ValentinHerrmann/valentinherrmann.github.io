@@ -1,5 +1,6 @@
 ---
 title: "Latex Summary Zoom"
+order: 4
 excerpt: "A small Latex library working similar to power points summary zoom."
 header:
   image: summaryzoom/banner.png

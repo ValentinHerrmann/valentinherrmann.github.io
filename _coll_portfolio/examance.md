@@ -1,5 +1,6 @@
 ---
 title: "Examance"
+order: 3
 excerpt: "Write LaTeX exams, grade them anonymously, and keep student data end-to-end encrypted"
 header:
   image: examance/banner.jpg

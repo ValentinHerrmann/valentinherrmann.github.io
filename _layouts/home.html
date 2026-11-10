@@ -10,7 +10,7 @@ classes:
 
 <h2 class="portfolio__title"><a href="/current_projects/">{{ site.data.ui-text[site.locale].coll_portfolio | default: "Current Projects" }}</a></h2>
 
-{% assign portfolio_items = site.coll_portfolio | default: site.collections['coll_portfolio'].docs %}
+{% assign portfolio_items = site.coll_portfolio | default: site.collections['coll_portfolio'].docs | sort: "order" %}
 
 <div class="portfolio-entries" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem;">
   {% for item in portfolio_items %}
@@ -35,7 +35,7 @@ classes:
 
 
 
-{% assign portfolio_items = site.coll_finished | default: site.collections['coll_finished'].docs %}
+{% assign portfolio_items = site.coll_finished | default: site.collections['coll_finished'].docs | sort: "order" %}
 
 <div class="portfolio-entries" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem;">
   {% for item in portfolio_items %}

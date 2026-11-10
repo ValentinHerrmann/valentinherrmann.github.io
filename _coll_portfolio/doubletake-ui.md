@@ -1,5 +1,6 @@
 ---
 title: "Doubletake UI"
+order: 4
 excerpt: "AirPlay and Miracast screen mirroring from Linux, with a simple desktop app"
 header:
   image: doubletake-ui/banner.jpg

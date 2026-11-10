@@ -1,5 +1,6 @@
 ---
 title: "PDF Presenter Network"
+order: 5
 excerpt: "Present PDF slides from one laptop; projectors and students' devices on the local network follow along"
 header:
   image: pdf-presenter-network/banner.jpg

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="640" viewBox="0 0 1400 640" font-family="DejaVu Sans, sans-serif">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker></defs>
+<rect width="1400" height="640" rx="24" fill="#0f172a"/>
+<g fill="#94a3b8" font-size="22" font-weight="bold" text-anchor="middle">
+<text x="230" y="50">1 · Student code</text><text x="700" y="50">2 · Fuzzy matching</text><text x="1170" y="50">3 · Two kinds of tests</text></g>
+<g font-family="DejaVu Sans Mono, monospace" font-size="24">
+<rect x="40" y="80" width="380" height="500" rx="16" fill="#1e293b"/>
+<text x="64" y="140" fill="#e2e8f0">class Car {</text>
+<text x="88" y="200" fill="#f87171">private double prize;</text>
+<text x="88" y="260" fill="#fbbf24">double getPrise()</text>
+<text x="88" y="320" fill="#e2e8f0">Integer seats;</text>
+<text x="88" y="380" fill="#64748b">// start() forgotten</text>
+<text x="64" y="440" fill="#e2e8f0">}</text>
+<text x="64" y="520" fill="#94a3b8" font-size="20">expected: price, getPrice(),</text>
+<text x="64" y="552" fill="#94a3b8" font-size="20">int seats, start()</text>
+<rect x="540" y="80" width="320" height="500" rx="16" fill="#1e3a8a"/>
+<text x="560" y="150" fill="#e2e8f0" font-size="22">price   ≈ prize</text><text x="560" y="182" fill="#fbbf24" font-size="20">⚠ DEVIATION</text>
+<text x="560" y="250" fill="#e2e8f0" font-size="20">getPrice ≈ getPrise</text><text x="560" y="282" fill="#fbbf24" font-size="20">⚠ DEVIATION</text>
+<text x="560" y="350" fill="#e2e8f0" font-size="22">int ≈ Integer</text><text x="560" y="382" fill="#4ade80" font-size="20">✓ tolerated</text>
+<text x="560" y="450" fill="#e2e8f0" font-size="22">start()</text><text x="560" y="482" fill="#f87171" font-size="20">❌ MISSING</text>
+<rect x="980" y="80" width="380" height="230" rx="16" fill="#1e293b"/>
+<text x="1000" y="125" fill="#e2e8f0" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold">Structure</text>
+<text x="1000" y="170" fill="#fbbf24" font-size="20">−1 point: prize</text>
+<text x="1000" y="205" fill="#fbbf24" font-size="20">−1 point: getPrise()</text>
+<text x="1000" y="240" fill="#f87171" font-size="20">−1 point: start()</text>
+<text x="1000" y="285" fill="#94a3b8" font-size="18">one point per element</text>
+<rect x="980" y="350" width="380" height="230" rx="16" fill="#14532d"/>
+<text x="1000" y="395" fill="#e2e8f0" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="bold">Behaviour</text>
+<text x="1000" y="440" fill="#4ade80" font-size="20">still runs on prize</text>
+<text x="1000" y="475" fill="#4ade80" font-size="20">still runs on getPrise()</text>
+<text x="1000" y="510" fill="#e2e8f0" font-size="20">mock() overrides them</text>
+<text x="1000" y="545" fill="#94a3b8" font-size="18">one mistake, one test</text>
+</g>
+<path d="M425,330 L535,330" stroke="#64748b" stroke-width="4" marker-end="url(#a)"/>
+<path d="M865,200 L975,200" stroke="#64748b" stroke-width="4" marker-end="url(#a)"/>
+<path d="M865,460 L975,460" stroke="#64748b" stroke-width="4" marker-end="url(#a)"/>
+</svg>

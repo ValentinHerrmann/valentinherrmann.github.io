@@ -1,5 +1,6 @@
 ---
 title: "CS education - Bachelor Thesis"
+order: 1
 excerpt: "Comparing different ways to give automated
  feedback on programming exercises in K-12
  education"

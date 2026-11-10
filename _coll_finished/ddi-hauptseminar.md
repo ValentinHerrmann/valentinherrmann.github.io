@@ -1,5 +1,6 @@
 ---
 title: "CS education - Advanced Seminar"
+order: 2
 excerpt: "Second year of programming in K-12 education - Influence of
   prior knowledge and working behavior with autograders on
   learning success."
