@@ -1,6 +1,6 @@
 ---
 title: "Fancy Teaching Scripts - Demo"
-excerpt: "Latex Projekt zur Erzeugung von Unterrichtsskripten und Präsentationen aus dem gleichen Sourcecode mit vielen technischen Features."
+excerpt: "LaTeX-Projekt zur Erzeugung von Unterrichtsskripten und Präsentationen aus dem gleichen Quellcode mit vielen technischen Features."
 header:
   image: /demo/banner.png
   teaser: /demo/overview.png

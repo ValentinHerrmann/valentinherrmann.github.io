@@ -1,15 +1,15 @@
 ---
-title: "Latex Summary Zoom"
+title: "LaTeX Summary Zoom"
 order: 4
-excerpt: "A small Latex library working similar to power points summary zoom."
+excerpt: "A small LaTeX library working similar to PowerPoint's Summary Zoom."
 header:
   image: summaryzoom/banner.png
   teaser: summaryzoom/overview.png
 ---
 
-### Latex Summary Zoom
+### LaTeX Summary Zoom
 
-A small Latex library working similar to power points summary zoom based on an answer by Steven B. Segletes in this TexExchange thread.
+A small LaTeX library working similar to PowerPoint's Summary Zoom based on an answer by Steven B. Segletes in this TeX StackExchange thread.
 
 For a defined set of slides, it creates a summary slide with clickable previews to each slide. The summary slide can be used to quickly navigate to any of the slides in the set and offer a quick overview of the content. Preview sizes and gaps are automatically adjusted to fit the page.
 
