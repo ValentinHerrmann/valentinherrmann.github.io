@@ -11,6 +11,7 @@ header:
 
 Project days, seminar topics, software projects: every term students have to be spread across options with a limited number of places. [MATWA](https://matwa.optimalmatching.com) computes good allocations, but wants the preferences as a list of numbers. This web app (called *Project Choice* in the UI) handles the rest. Students rank the options in a simple survey. The teacher runs MATWA's algorithms from the browser, compares the results and publishes one with a click. Nobody converts priorities into MATWA's number format by hand.
 
+**Try it:** [matching.valentin-herrmann.com](https://matching.valentin-herrmann.com) ([demo survey](https://matching.valentin-herrmann.com/demo), no sign-up)<br>
 **Code at Github:** [ValentinHerrmann/MATWA_UI](https://github.com/ValentinHerrmann/MATWA_UI)
 
 <figure class="half">
@@ -37,7 +38,7 @@ The teacher dashboard leads through four steps: **1 Options**, **2 Collect answe
 - **Expiry:** each survey and its files are deleted automatically after the expiry date (at most one year).
 
 ### Try the demo
-The home page has a **Try the demo** button: a read-only example survey with 28 answers and six allocations, in German and English. The rankings are built so that MATWA's algorithms disagree: *Greedy* gives 14 of 28 first choices but sends three students to their 4th choice, *Generous* sends nobody below a 3rd choice. You can also try the student view.
+The [home page](https://matching.valentin-herrmann.com) has a **[Try the demo](https://matching.valentin-herrmann.com/demo)** button: a read-only example survey with 28 answers and six allocations, in German and English. The rankings are built so that MATWA's algorithms disagree: *Greedy* gives 14 of 28 first choices but sends three students to their 4th choice, *Generous* sends nobody below a 3rd choice. You can also try the student view.
 
 ## Self-hosting
 
