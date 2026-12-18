@@ -37,6 +37,15 @@ Since the first beta, Examance has grown from an exam tool into a companion for 
 
 ---
 
+<figure class="third">
+  {% include pdf-preview.html pdf="https://docs.examance.de/posters/examance-story-sonntag.pdf" alt="Poster: Sunday evening" %}
+  {% include pdf-preview.html pdf="https://docs.examance.de/posters/examance-story-schuljahr.pdf" alt="Poster: A school year" %}
+  {% include pdf-preview.html pdf="https://docs.examance.de/posters/examance-story-stimmen.pdf" alt="Poster: Voices" %}
+  <figcaption><b>For the notice board (A2):</b> three promotional story posters: <a href="https://docs.examance.de/posters/examance-story-sonntag.pdf">Sunday evening, free this time</a> &middot; <a href="https://docs.examance.de/posters/examance-story-schuljahr.pdf">A school year, no retyping</a> &middot; <a href="https://docs.examance.de/posters/examance-story-stimmen.pdf">"I enjoy grading again."</a></figcaption>
+</figure>
+
+---
+
 ## Why Examance
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin: 1.5rem 0;">
@@ -256,11 +265,4 @@ Built specifically around German public school compliance (DSGVO / GDPR).
 <figure class="half">
   {% include pdf-preview.html pdf="https://docs.examance.de/posters/examance-info.pdf" pages="1,2" alt="Poster Architecture &amp; Privacy" %}
   <figcaption><b>Architecture &amp; Privacy (A3):</b> Technical breakdown of cryptography and school deployment. &middot; <a href="https://docs.examance.de/posters/examance-info.pdf"><i class="fas fa-file-pdf"></i> Download PDF</a></figcaption>
-</figure>
-
-<figure class="third">
-  {% include pdf-preview.html pdf="https://docs.examance.de/posters/examance-story-sonntag.pdf" alt="Poster: Sunday evening" %}
-  {% include pdf-preview.html pdf="https://docs.examance.de/posters/examance-story-schuljahr.pdf" alt="Poster: A school year" %}
-  {% include pdf-preview.html pdf="https://docs.examance.de/posters/examance-story-stimmen.pdf" alt="Poster: Voices" %}
-  <figcaption><b>For the notice board (A2):</b> three promotional story posters: <a href="https://docs.examance.de/posters/examance-story-sonntag.pdf">Sunday evening, free this time</a> &middot; <a href="https://docs.examance.de/posters/examance-story-schuljahr.pdf">A school year, no retyping</a> &middot; <a href="https://docs.examance.de/posters/examance-story-stimmen.pdf">"I enjoy grading again."</a></figcaption>
 </figure>
